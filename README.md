@@ -2,7 +2,7 @@
 
 An Egg Heist companion overlay for **Aniimo**, written in C# (WPF, .NET 9).
 
-![Version](https://img.shields.io/badge/version-1.0.0.1--Preview-blue)
+![Version](https://img.shields.io/badge/version-1.0.0.2--Preview-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows_10/11-lightgrey)
 ![Price](https://img.shields.io/badge/price-Free-brightgreen)
 
