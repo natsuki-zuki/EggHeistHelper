@@ -2,7 +2,7 @@
 
 ตัวช่วย overlay สำหรับโหมด Egg Heist ของ **Aniimo** เขียนด้วย C# (WPF, .NET 9)
 
-![Version](https://img.shields.io/badge/version-1.0.0.2--Preview-blue)
+![Version](https://img.shields.io/badge/version-1.0.0.3--Preview-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows_10/11-lightgrey)
 ![Price](https://img.shields.io/badge/price-Free-brightgreen)
 
